@@ -279,14 +279,14 @@ impl Player {
 		let default_output_config = device.default_output_config().unwrap();
 		let stream_config = StreamConfig::from(default_output_config);
 
-		let mut process = Process::new(stream_config.clone(), from_main_rx, to_main_tx);
+		let mut process = Process::new(stream_config, from_main_rx, to_main_tx);
 
 		let stream = device
 			.build_output_stream(
-				&stream_config,
+				stream_config,
 				move |data: &mut [f32], _: &cpal::OutputCallbackInfo| process.process(data),
-				|err| match err {
-					cpal::StreamError::BufferUnderrun => {}
+				|err| match err.kind() {
+					cpal::ErrorKind::Xrun => {}
 					_ => panic!("an error occured {err:?}"),
 				},
 				None,

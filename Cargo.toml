@@ -7,14 +7,14 @@ edition = "2024"
 arrayvec = "0.7.6"
 camino = { version = "1.2.2", features = ["serde1"] }
 color-eyre = { version = "0.6.5", default-features = false, features = ["track-caller"] }
-cpal = { version = "0.17.3", default-features = false, features = ["audio_thread_priority"] }
+cpal = "0.18.1"
 creek = { version = "1.2.3", default-features = false, features = ["decode", "decode-mp3"] }
 dirs = "6.0.0"
 id3 = { version = "1.16.4", default-features = false }
 rand = "0.10.1"
 ratatui = "0.30.0"
 rtrb = "0.3.4"
-rubato = { version = "2.0.0", default-features = false }
+rubato = { version = "3.0.0", default-features = false }
 serde = { version = "1.0.228", features = ["derive", "rc"] }
 serde_json = "1.0.149"
 smol = { version = "2.0.2", optional = true }
