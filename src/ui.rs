@@ -66,7 +66,7 @@ pub struct Ui {
 impl Debug for Ui {
 	fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
 		f.debug_struct("Ui")
-			.field("popups", &[..])
+			.field("popups", &[..; 4])
 			.field("popup", &self.popup)
 			.finish()
 	}

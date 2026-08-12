@@ -4,24 +4,24 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
-arrayvec = "0.7.6"
-camino = { version = "1.2.2", features = ["serde1"] }
+arrayvec = "0.7.8"
+camino = { version = "1.2.5", features = ["serde1"] }
 color-eyre = { version = "0.6.5", default-features = false, features = ["track-caller"] }
 cpal = "0.18.1"
 creek = { version = "1.2.3", default-features = false, features = ["decode", "decode-mp3"] }
 dirs = "6.0.0"
-id3 = { version = "1.16.4", default-features = false }
-rand = "0.10.1"
-ratatui = "0.30.0"
+id3 = { version = "1.17.1", default-features = false }
+rand = "0.10.2"
+ratatui = "0.30.2"
 rtrb = "0.3.4"
-rubato = { version = "3.0.0", default-features = false }
-serde = { version = "1.0.228", features = ["derive", "rc"] }
-serde_json = "1.0.149"
+rubato = { version = "5.0.0", default-features = false }
+serde = { version = "1.0.229", features = ["derive", "rc"] }
+serde_json = "1.0.151"
 smol = { version = "2.0.2", optional = true }
-thiserror = "2.0.18"
+thiserror = "2.0.20"
 unicase = "2.9.0"
 walkdir = "2.5.0"
-zbus = { version = "5.15.0", optional = true }
+zbus = { version = "5.19.0", optional = true }
 
 [lints.clippy]
 inconsistent_struct_constructor = "warn"
